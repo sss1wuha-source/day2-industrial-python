@@ -1,0 +1,4 @@
+﻿{
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": ["task1_uml", "task2_tools", "task3_oop", "task4_data"]
+}
