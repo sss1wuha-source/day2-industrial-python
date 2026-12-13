@@ -12,7 +12,11 @@ INPUT_FILE = DATA_DIR / "sales.csv"
 
 
 def main() -> None:
-    sales = pd.read_csv(INPUT_FILE, parse_dates=["date"])
+    sales = pd.read_csv(INPUT_FILE, parse_dates=["date"]) 
+    
+    if sales.empty:
+        print("Файл sales.csv пуст: графики не строятся.")
+        return
 
     # NumPy векторно вычисляет выручку для всех строк.
     units = sales["units"].to_numpy(dtype=np.int64)
